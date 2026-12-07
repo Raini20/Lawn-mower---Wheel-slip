@@ -1,0 +1,5 @@
+numpy
+scipy
+opencv-python>=4.7
+matplotlib
+pillow
